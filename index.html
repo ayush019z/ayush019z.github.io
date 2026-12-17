@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ayush Raj — freelance software engineer & builder.">
+  <title>ayush raj</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' font-family='monospace' fill='%23f2f2f2'%3E%3E%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="home-page">
+  <canvas id="drafting-bg" aria-hidden="true"></canvas>
+
+  <!-- Right-clinging Mathematical & Mechanical Drafting Plate (click to cycle) -->
+  <div class="hero-plate-wrap" data-mode="0" title="Click to cycle plate">
+    <svg id="hero-plate" class="hero-plate" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive mathematical drafting plate">
+      <defs>
+        <radialGradient id="plateGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="currentColor" stop-opacity="0.1"/>
+          <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <g class="plate-spin-slow">
+        <circle cx="320" cy="300" r="275" stroke="currentColor" stroke-width="0.55" stroke-dasharray="1 7" opacity="0.32"/>
+        <circle cx="320" cy="300" r="260" stroke="currentColor" stroke-width="0.65" stroke-dasharray="4 8" opacity="0.38"/>
+        <circle cx="320" cy="300" r="210" stroke="currentColor" stroke-width="0.75" opacity="0.22"/>
+        <circle cx="320" cy="300" r="145" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 6" opacity="0.28"/>
+        <line x1="320" y1="20" x2="320" y2="46" stroke="currentColor" stroke-width="0.8" opacity="0.55"/>
+        <line x1="320" y1="554" x2="320" y2="580" stroke="currentColor" stroke-width="0.8" opacity="0.55"/>
+        <line x1="40" y1="300" x2="66" y2="300" stroke="currentColor" stroke-width="0.8" opacity="0.55"/>
+        <line x1="574" y1="300" x2="600" y2="300" stroke="currentColor" stroke-width="0.8" opacity="0.55"/>
+      </g>
+
+      <g class="plate-spin-reverse" opacity="0.24">
+        <circle cx="320" cy="300" r="236" stroke="currentColor" stroke-width="0.6" stroke-dasharray="14 6 2 6"/>
+        <circle cx="320" cy="300" r="88" stroke="currentColor" stroke-width="0.55" stroke-dasharray="3 5"/>
+      </g>
+
+      <g class="plate-layer plate-layer-0 is-active"><circle cx="320" cy="300" r="160" fill="url(#plateGlow)" opacity="0.55"/><g id="spiral-zoom-group"></g></g>
+      <g class="plate-layer plate-layer-1"><g id="gear-group"></g></g>
+      <g class="plate-layer plate-layer-2"><g id="galois-group"></g></g>
+      <g class="plate-layer plate-layer-3"><g id="orbital-group"></g></g>
+
+      <g opacity="0.55">
+        <line x1="306" y1="300" x2="334" y2="300" stroke="currentColor" stroke-width="0.75"/>
+        <line x1="320" y1="286" x2="320" y2="314" stroke="currentColor" stroke-width="0.75"/>
+        <circle cx="320" cy="300" r="2.2" fill="currentColor"/>
+      </g>
+    </svg>
+    <div class="plate-caption" id="plate-caption">PLATE 01 · GOLDEN SPIRAL (CLICK TO CYCLE)</div>
+  </div>
+
+  <div class="container">
+    <nav aria-label="Primary">
+      <div class="nav-pill" aria-hidden="true"></div>
+      <ul>
+        <li><a href="#top" class="active">home</a></li>
+        <li><a href="#work">services</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="#contact">contact</a></li>
+        <li class="theme-toggle">
+          <button type="button" id="theme-toggle-btn" aria-label="Toggle dark and light theme" title="Toggle theme">
+            <span id="theme-icon">☾</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="top">
+      <header class="hero-header">
+        <p class="hero-kicker">&gt; ayush raj // freelance software engineer</p>
+        <h1 class="scramble-target">Ayush Raj.</h1>
+        <p class="hero-sub">I build fast websites, web apps, and custom tools for businesses and founders.</p>
+      </header>
+
+      <section class="bio">
+        <p>
+          I'm a freelance developer focused on <span class="highlight1">clean, reliable software that ships on time.</span>
+          Whether you need a sharp site for your business, a custom web app, or automation that cuts out manual work, you work directly with me from idea to launch.
+        </p>
+
+        <p>
+          No agency bloat, no confusing jargon — just <span class="highlight">fast load times, clear pricing,</span> and code that's easy to maintain. I work async-first over email, Telegram, or Discord with regular preview links and milestone delivery.
+        </p>
+      </section>
+
+      <section class="artifacts-section" id="work">
+        <div class="section-header">
+          <span class="section-index">What I Build</span>
+        </div>
+        <div class="artifact-list">
+          <a href="#contact" class="artifact-row">
+            <span class="artifact-id">01</span>
+            <span class="artifact-name">Business Websites</span>
+            <span class="artifact-spec">Fast, mobile-ready sites designed to turn visitors into customers</span>
+            <span class="artifact-arrow">↗</span>
+          </a>
+          <a href="#contact" class="artifact-row">
+            <span class="artifact-id">02</span>
+            <span class="artifact-name">Web Applications</span>
+            <span class="artifact-spec">Custom dashboards, booking systems, and full-stack React / Next.js apps</span>
+            <span class="artifact-arrow">↗</span>
+          </a>
+          <a href="#contact" class="artifact-row">
+            <span class="artifact-id">03</span>
+            <span class="artifact-name">APIs &amp; Automation</span>
+            <span class="artifact-spec">Backends, payment &amp; WhatsApp/email integrations, and workflow tools</span>
+            <span class="artifact-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="artifacts-section" id="projects">
+        <div class="section-header">
+          <span class="section-index">Selected Projects</span>
+          <a href="projects.html" class="section-more">view all ↗</a>
+        </div>
+        <div class="artifact-list">
+          <div class="artifact-row">
+            <span class="artifact-id">01</span>
+            <span class="artifact-name">HomeOS <span class="project-lang">Private</span></span>
+            <span class="artifact-spec">Home automation &amp; system control dashboard — JavaScript</span>
+            <span class="artifact-arrow">—</span>
+          </div>
+          <a href="https://github.com/ayush019z/laya-tizen" target="_blank" rel="noopener" class="artifact-row">
+            <span class="artifact-id">02</span>
+            <span class="artifact-name">Laya Tizen</span>
+            <span class="artifact-spec">Samsung Smart TV app with OTA update channel — JavaScript, Tizen OS</span>
+            <span class="artifact-arrow">↗</span>
+          </a>
+          <div class="artifact-row">
+            <span class="artifact-id">03</span>
+            <span class="artifact-name">Scoreboard Bot <span class="project-lang">Private</span></span>
+            <span class="artifact-spec">Live cricket scoreboard &amp; Discord automation — Python</span>
+            <span class="artifact-arrow">—</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer" id="contact">
+        <div class="footer-email">
+          <span>let's talk: </span>
+          <a href="mailto:ayushrajjj24@gmail.com">ayushrajjj24@gmail.com</a>
+          <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">copy</button>
+        </div>
+        <div class="footer-links">
+          <a href="https://t.me/adbcac" target="_blank" rel="noopener">telegram (@adbcac)</a>
+          <a href="https://discord.com/users/773574818121383958" target="_blank" rel="noopener">discord (@ayush.rajj)</a>
+          <a href="https://github.com/ayush019z" target="_blank" rel="noopener">github (@ayush019z)</a>
+          <a href="#top">top ↑</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
