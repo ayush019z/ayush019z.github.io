@@ -94,19 +94,19 @@ body {
   height: 620px;
   z-index: 1;
   color: var(--text-bright);
-  opacity: 0.42;
   cursor: pointer;
-  transition: opacity 0.3s ease;
-}
-
-.hero-plate-wrap:hover {
-  opacity: 0.68;
 }
 
 .hero-plate {
   width: 100%;
   height: 100%;
   display: block;
+  opacity: 0.42;
+  transition: opacity 0.3s ease;
+}
+
+.hero-plate-wrap:hover .hero-plate {
+  opacity: 0.68;
 }
 
 .plate-layer {
